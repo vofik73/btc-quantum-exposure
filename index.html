@@ -93,6 +93,17 @@ footer a{color:var(--acc);text-decoration:none}
     <p class="disclaimer">This is an informational estimate, not financial advice. It checks one address's on-chain history. It does not analyze wallets, seeds or other addresses.</p>
   </div>
 
+  <div class="card" id="donate" style="margin-top:26px">
+  <p><strong>Support the project</strong></p>
+  <p class="hint">If this checker helped you plan your migration, consider supporting its development. Donations go to a dedicated address used for this purpose only.</p>
+  <div style="display:flex;gap:16px;align-items:center;flex-wrap:wrap">
+    <code id="donAddr" style="background:#0d131b;border:1px solid var(--line);border-radius:8px;padding:10px 12px;font-size:.85rem;word-break:break-all;flex:1;min-width:260px">bc1p272a2wnd7kclteath70mptlk788cr36hqnfykqxdmkh9fxnzuuxqky753r</code>
+    <button type="button" style="width:auto;padding:10px 18px;margin-top:0" onclick="(function(){var a=document.getElementById('donAddr');if(navigator.clipboard){navigator.clipboard.writeText(a.textContent.trim())}})()">Copy</button>
+    <img src="donate_qr.png" alt="Donation address QR (bitcoin:)" width="110" height="110" style="border-radius:8px">
+  </div>
+  <p class="hint">Tip: keep personal funds at fresh, never-reused addresses — this donation address intentionally accumulates history.</p>
+</div>
+
   <footer>
     <span class="tag">Powered by <a href="https://x.com/Valdemarvip" target="_blank" rel="noopener">@Valdemarvip</a></span>
     <span class="tag">AI + Crypto Security 🕳️</span>
